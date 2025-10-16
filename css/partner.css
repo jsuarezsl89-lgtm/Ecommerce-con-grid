@@ -1,0 +1,141 @@
+/* === HERO SECTION === */
+.hero {
+    text-align: center;
+    background: #001f3f;
+    color: white;
+    padding: 1rem;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.8rem;
+    color: #fff;
+    margin-top: -2rem;
+    margin-bottom: 0;
+}
+
+/* === BRANDS SECTION === */
+.brands {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #f8f8f8;
+}
+
+.brands h2 {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+    color: #111;
+}
+
+.brands p {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+/* === GRID DE MARCAS === */
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.brand-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 2rem 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.brand-card img {
+    width: 20%;
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+.brand-card h3 {
+    color: #111;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.brand-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+/* === BOTONES === */
+.btn {
+    display: inline-block;
+    background-color: #001f3f; /* azul oscuro elegante */
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #003366;
+}
+
+/* === SECCIÓN DE COLABORACIÓN === */
+.collaboration {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #fff;
+}
+
+.collaboration h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #111;
+}
+
+.collaboration p {
+    color: #444;
+    width: 80%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 992px) {
+    .brand-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 4rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .brand-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-card {
+        padding: 1.5rem;
+    }
+}
